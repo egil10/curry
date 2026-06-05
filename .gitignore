@@ -1,0 +1,27 @@
+# ============================================================
+# Curry-Honor .gitignore
+# ============================================================
+
+# Data — contains identifiable career profiles.
+# NEVER commit raw profiles or generated graph data.
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
